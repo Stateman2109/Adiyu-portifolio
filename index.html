@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adiyu | Elite Developer Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+<img src="image/stm-logo.png" style="width: 10%; height: 25px;"  alt="">
+<div class="logo"></div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Hi I'm Adiyu N.A
+</h1>
+
+<h2>I build <span class="typing"></span></h2>
+
+<br>
+
+<a class="btn" href="cv.pdf">Download CV</a>
+
+<a class="btn" href="https://wa.me/2347037368995">
+WhatsApp
+</a>
+
+<a class="btn" href="https://github.com/Stateman2109">
+GitHub
+</a>
+
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<br><br>
+
+<div class="projects-grid">
+
+<div class="card">
+
+<img src="image/sdg-github.PNG">
+
+<div class="card-content">
+
+<h3>NYSC SDG4 CBT Platform</h3>
+
+<p>CBT platform used during school outreach programs.</p>
+
+<a class="btn"
+href="https://nysc-sdg4.vercel.app/">
+Live
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="image/cgpa-github.PNG">
+
+<div class="card-content">
+
+<h3>Polytechnic CGPA Calculator</h3>
+
+<p>Simple GPA & CGPA calculation tool.</p>
+
+<a class="btn"
+href="https://polytechnic-cgpa-calculation-382e.vercel.app/">
+Live
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="image/dee-github.PNG">
+
+<div class="card-content">
+
+<h3> Dee-Perfect Class International Secondary School CBT System</h3>
+
+<p>CBT system built for a secondary school.</p>
+
+<a class="btn"
+href="https://dee-perfect.vercel.app/">
+Live
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<br>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">SQL</div>
+<div class="skill">Responsive Web Design</div>
+<div class="skill">CBT System Development</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<div class="social">
+
+<a href="https://github.com/Stateman2109">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://wa.me/2347037368995">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Adiyu Developer Portfolio
+
+</footer>
+
+<script>
+
+const words=["CBT Systems","Education Platforms","Web Apps","Mobile Apps"]
+let i=0
+let timer
+
+function typingEffect(){
+
+let word=words[i].split("")
+let loopTyping=function(){
+
+if(word.length>0){
+document.querySelector(".typing").innerHTML+=word.shift()
+}else{
+deletingEffect()
+return
+}
+
+timer=setTimeout(loopTyping,120)
+
+}
+
+loopTyping()
+
+}
+
+function deletingEffect(){
+
+let word=words[i].split("")
+
+let loopDeleting=function(){
+
+if(word.length>0){
+word.pop()
+document.querySelector(".typing").innerHTML=word.join("")
+}else{
+i++
+if(i>=words.length){
+i=0
+}
+typingEffect()
+return
+}
+
+timer=setTimeout(loopDeleting,60)
+
+}
+
+loopDeleting()
+
+}
+
+typingEffect()
+
+particlesJS("particles-js",{
+
+particles:{
+number:{value:80},
+size:{value:3},
+move:{speed:2},
+line_linked:{enable:true}
+}
+
+})
+
+</script>
+
+</body>
+</html>
